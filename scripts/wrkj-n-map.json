@@ -1,0 +1,591 @@
+{
+  "source": "templates/B-右上5G版.potx",
+  "template_id": "WRKJ-N",
+  "slide_size": {
+    "cx": 12192000,
+    "cy": 6858000
+  },
+  "masters": [
+    {
+      "file": "slideMaster1.xml",
+      "name": "B 右上5G版",
+      "txStyles": {}
+    }
+  ],
+  "layouts": [
+    {
+      "file": "slideLayout1.xml",
+      "name": "B1 封面与章节过渡",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 封面标题",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 1223873,
+            "y": 2287769
+          },
+          "ext": {
+            "cx": 9744253,
+            "cy": 1248833
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 44.0,
+              "bold": true,
+              "color": "C00000"
+            }
+          ]
+        },
+        {
+          "name": "F 封面落款",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 12,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 3023785,
+            "y": 3775317
+          },
+          "ext": {
+            "cx": 6144427,
+            "cy": 481076
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 20.0,
+              "color": "scheme:tx1"
+            },
+            {
+              "lvl": 1,
+              "align": null,
+              "bullet": null,
+              "size": 32.0
+            },
+            {
+              "lvl": 2,
+              "align": null,
+              "bullet": null,
+              "size": 26.6
+            },
+            {
+              "lvl": 3,
+              "align": null,
+              "bullet": null,
+              "size": 24.0
+            },
+            {
+              "lvl": 4,
+              "align": null,
+              "bullet": null,
+              "size": 24.0
+            }
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout2.xml",
+      "name": "B2 标题正文与目录",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "off": {
+            "x": 304800,
+            "y": 175551
+          },
+          "ext": {
+            "cx": 10568939,
+            "cy": 523701
+          },
+          "sample_text": [
+            "单击此处编辑母版标题样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "l",
+              "bullet": "none",
+              "size": 24.0,
+              "bold": true,
+              "color": "C00000",
+              "latin": "+mj-ea",
+              "ea": "+mj-ea",
+              "cs": "+mj-cs"
+            }
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout3.xml",
+      "name": "B3 照片封底",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 结束语",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "off": {
+            "x": 304800,
+            "y": 2679693
+          },
+          "ext": {
+            "cx": 11582400,
+            "cy": 954101
+          },
+          "sample_text": [
+            "恳请批评指正!"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "bullet": null,
+              "size": 60.0,
+              "color": "scheme:bg1",
+              "latin": "微软雅黑",
+              "ea": "微软雅黑",
+              "cs": "+mn-cs"
+            }
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout4.xml",
+      "name": "B4 5G 标识尾页",
+      "master": "slideMaster1.xml",
+      "placeholders": [],
+      "own_txStyles": null
+    }
+  ],
+  "sample_slides": [
+    {
+      "file": "slide1.xml",
+      "layout": "slideLayout1.xml",
+      "purpose": "cover",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 封面标题",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "F 封面落款",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 12,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide2.xml",
+      "layout": "slideLayout2.xml",
+      "purpose": "toc",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 目录标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "目录",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 1",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3111137,
+            "y": 1789610
+          },
+          "ext": {
+            "cx": 705394,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "一",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"2400\" b=\"1\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 1",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3907971,
+            "y": 1789610
+          },
+          "ext": {
+            "cx": 5172892,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "x",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"en-US\" altLang=\"zh-CN\" sz=\"2400\" b=\"1\" spc=\"300\" dirty=\"0\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 2",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3111137,
+            "y": 2721427
+          },
+          "ext": {
+            "cx": 705394,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "二",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"2400\" b=\"1\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 2",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3907971,
+            "y": 2721427
+          },
+          "ext": {
+            "cx": 5172892,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "x",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"en-US\" altLang=\"zh-CN\" sz=\"2400\" b=\"1\" spc=\"300\" dirty=\"0\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 3",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3111137,
+            "y": 3653244
+          },
+          "ext": {
+            "cx": 705394,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "三",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"2400\" b=\"1\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 3",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3907971,
+            "y": 3653244
+          },
+          "ext": {
+            "cx": 5172892,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "x",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"en-US\" altLang=\"zh-CN\" sz=\"2400\" b=\"1\" spc=\"300\" dirty=\"0\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 4",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3111137,
+            "y": 4585062
+          },
+          "ext": {
+            "cx": 705394,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "四",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"2400\" b=\"1\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 4",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3907971,
+            "y": 4585062
+          },
+          "ext": {
+            "cx": 5172892,
+            "cy": 705394
+          },
+          "paragraphs": [
+            {
+              "text": "x",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "size": 24.0,
+                "bold": true,
+                "color": "000000"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"en-US\" altLang=\"zh-CN\" sz=\"2400\" b=\"1\" spc=\"300\" dirty=\"0\"><a:solidFill><a:sysClr val=\"windowText\" lastClr=\"000000\" /></a:solidFill></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide3.xml",
+      "layout": "slideLayout2.xml",
+      "purpose": "single",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide4.xml",
+      "layout": "slideLayout3.xml",
+      "purpose": "section",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 结束语",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "layouts_count": 4,
+    "masters_count": 1,
+    "sample_slides_count": 4,
+    "note": "生成时按 layout.file 选版式; 占位符按 type+idx 定位; 层级样式查 levels(占位符自带) 或 master.txStyles; 填文字用 a:pPr lvl=N 控层级, 不写显式 rPr 以保留模板样式."
+  }
+}

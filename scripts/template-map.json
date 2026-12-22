@@ -1,0 +1,1046 @@
+{
+  "source": "templates/A-左红签版.potx",
+  "template_id": "CTUT",
+  "slide_size": {
+    "cx": 12192000,
+    "cy": 6858000
+  },
+  "masters": [
+    {
+      "file": "slideMaster1.xml",
+      "name": "A 左红签版",
+      "txStyles": {}
+    }
+  ],
+  "layouts": [
+    {
+      "file": "slideLayout1.xml",
+      "name": "A1 封面与章节过渡",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 封面标题",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 479425,
+            "y": 2163841
+          },
+          "ext": {
+            "cx": 11233150,
+            "cy": 1006366
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 36.0,
+              "bold": true,
+              "color": "C00000",
+              "latin": "Microsoft YaHei",
+              "ea": "Microsoft YaHei"
+            }
+          ]
+        },
+        {
+          "name": "F 封面落款",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 11,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 479424,
+            "y": 4468224
+          },
+          "ext": {
+            "cx": 11233151,
+            "cy": 791934
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 18.0,
+              "latin": "KaiTi_GB2312",
+              "ea": "KaiTi_GB2312",
+              "cs": "+mn-ea"
+            }
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout2.xml",
+      "name": "A2 目录",
+      "master": "slideMaster1.xml",
+      "placeholders": [],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout3.xml",
+      "name": "A3 单节正文",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "off": {
+            "x": 1772478,
+            "y": 155587
+          },
+          "ext": {
+            "cx": 9038957,
+            "cy": 683134
+          },
+          "sample_text": [
+            "单击此处编辑母版标题样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "l",
+              "bullet": null,
+              "size": 24.0,
+              "bold": true,
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        },
+        {
+          "name": "Z1 一级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 0,
+            "y": 155586
+          },
+          "ext": {
+            "cx": 1773238,
+            "cy": 751636
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 14.0,
+              "color": "scheme:bg1",
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        },
+        {
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 12,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 11762774,
+            "y": 517755
+          },
+          "ext": {
+            "cx": 429224,
+            "cy": 294795
+          },
+          "sample_text": [
+            "‹#›"
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout4.xml",
+      "name": "A4 双节正文",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "off": {
+            "x": 1772478,
+            "y": 155587
+          },
+          "ext": {
+            "cx": 9038957,
+            "cy": 683134
+          },
+          "sample_text": [
+            "单击此处编辑母版标题样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "l",
+              "bullet": null,
+              "size": 24.0,
+              "bold": true,
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        },
+        {
+          "name": "Z1 一级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 0,
+            "y": 183609
+          },
+          "ext": {
+            "cx": 1773238,
+            "cy": 344744
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "just",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 14.0,
+              "bold": true,
+              "color": "scheme:bg1",
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        },
+        {
+          "name": "Z2 二级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 11,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 0,
+            "y": 482807
+          },
+          "ext": {
+            "cx": 1773238,
+            "cy": 303572
+          },
+          "sample_text": [
+            "单击此处编辑母版文本样式"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "just",
+              "marL_pt": 0.0,
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 14.0,
+              "color": "scheme:bg1",
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        },
+        {
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 12,
+          "ph_sz": "quarter",
+          "off": {
+            "x": 11762774,
+            "y": 517755
+          },
+          "ext": {
+            "cx": 429224,
+            "cy": 294795
+          },
+          "sample_text": [
+            "‹#›"
+          ]
+        }
+      ],
+      "own_txStyles": null
+    },
+    {
+      "file": "slideLayout5.xml",
+      "name": "A5 照片封底",
+      "master": "slideMaster1.xml",
+      "placeholders": [
+        {
+          "name": "T 结束语",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "off": {
+            "x": 304920,
+            "y": 2684160
+          },
+          "ext": {
+            "cx": 11581920,
+            "cy": 945000
+          },
+          "sample_text": [
+            "恳请批评指正!"
+          ],
+          "levels": [
+            {
+              "lvl": 0,
+              "align": "ctr",
+              "indent_pt": 0.0,
+              "bullet": "none",
+              "size": 60.0,
+              "bold": true,
+              "color": "scheme:lt1",
+              "latin": "微软雅黑",
+              "ea": "微软雅黑"
+            }
+          ]
+        }
+      ],
+      "own_txStyles": null
+    }
+  ],
+  "sample_slides": [
+    {
+      "file": "slide1.xml",
+      "layout": "slideLayout1.xml",
+      "purpose": "section",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 封面标题",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "paragraphs": [
+            {
+              "text": "标题标题标题标题",
+              "pPr": {},
+              "rPr": {
+                "latin": "+mn-lt",
+                "ea": "+mn-ea",
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:latin typeface=\"+mn-lt\" /><a:ea typeface=\"+mn-ea\" /><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "F 封面落款",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 11,
+          "paragraphs": [
+            {
+              "text": "落款",
+              "pPr": {},
+              "rPr": {
+                "latin": "+mn-lt",
+                "ea": "+mn-ea",
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:latin typeface=\"+mn-lt\" /><a:ea typeface=\"+mn-ea\" /><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            },
+            {
+              "text": "日期",
+              "pPr": {},
+              "rPr": {
+                "latin": "+mn-lt",
+                "ea": "+mn-ea",
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:latin typeface=\"+mn-lt\" /><a:ea typeface=\"+mn-ea\" /><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide2.xml",
+      "layout": "slideLayout2.xml",
+      "purpose": "cover",
+      "shapes": [
+        {
+          "kind": "textbox",
+          "name": "目录序号 1",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 2194902,
+            "y": 2361363
+          },
+          "ext": {
+            "cx": 749021,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "一",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 2",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 2194902,
+            "y": 3213526
+          },
+          "ext": {
+            "cx": 749021,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "二",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录序号 3",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 2194901,
+            "y": 4065689
+          },
+          "ext": {
+            "cx": 749021,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "三",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 1",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3327663,
+            "y": 2361363
+          },
+          "ext": {
+            "cx": 6669436,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "章节一",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 2",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3327663,
+            "y": 3209775
+          },
+          "ext": {
+            "cx": 6669436,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "章节二",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "目录标题 3",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 3327663,
+            "y": 4065689
+          },
+          "ext": {
+            "cx": 6669436,
+            "cy": 582805
+          },
+          "paragraphs": [
+            {
+              "text": "章节三内容",
+              "pPr": {
+                "algn": "ctr"
+              },
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\" />",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 4294967295,
+          "off": {
+            "x": 11763375,
+            "y": 6426200
+          },
+          "ext": {
+            "cx": 428625,
+            "cy": 295275
+          },
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:endParaRPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide3.xml",
+      "layout": "slideLayout3.xml",
+      "purpose": "single",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "Z1 一级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 12,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:endParaRPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide4.xml",
+      "layout": "slideLayout4.xml",
+      "purpose": "dual",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "Z1 一级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "Z2 二级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 11,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 12,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {
+                "cs": "+mn-ea"
+              },
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:endParaRPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide5.xml",
+      "layout": "slideLayout5.xml",
+      "purpose": "other",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 结束语",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "谢谢",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "P 页码",
+          "type": "slideNum",
+          "raw_type": "sldNum",
+          "idx": 4294967295,
+          "off": {
+            "x": 11763375,
+            "y": 517525
+          },
+          "ext": {
+            "cx": 428625,
+            "cy": 295275
+          },
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" dirty=\"0\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "slide6.xml",
+      "layout": "slideLayout3.xml",
+      "purpose": "style-sample",
+      "shapes": [
+        {
+          "kind": "placeholder",
+          "name": "T 页面标题",
+          "type": "title",
+          "raw_type": "title",
+          "idx": null,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "placeholder",
+          "name": "Z1 一级章节",
+          "type": "body",
+          "raw_type": "body",
+          "idx": 10,
+          "paragraphs": [
+            {
+              "text": "",
+              "pPr": {},
+              "rPr": {},
+              "rPr_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" lang=\"zh-CN\" altLang=\"en-US\" />",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "文本框 3",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 4129756,
+            "y": 1168924
+          },
+          "ext": {
+            "cx": 3932487,
+            "cy": 874407
+          },
+          "paragraphs": [
+            {
+              "text": "大标题大标题大标题18号字加粗红色",
+              "pPr": {
+                "algn": "ctr",
+                "lnSpc_pct": "150000"
+              },
+              "rPr": {
+                "bold": true,
+                "color": "C00000",
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"C00000\" /></a:solidFill><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "heading"
+            },
+            {
+              "text": "换行换行换行1.5倍行距默认",
+              "pPr": {
+                "algn": "ctr",
+                "lnSpc_pct": "150000"
+              },
+              "rPr": {
+                "bold": true,
+                "color": "C00000",
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"ctr\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"C00000\" /></a:solidFill><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "heading"
+            }
+          ],
+          "provides_lvls": [
+            "heading"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "文本框 5",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 479425,
+            "y": 2545236
+          },
+          "ext": {
+            "cx": 3356949,
+            "cy": 700576
+          },
+          "paragraphs": [
+            {
+              "text": "默认正文字体一二三四五六测试14号微软雅黑正文，两端对齐，1.5倍行距",
+              "pPr": {
+                "algn": "just",
+                "lnSpc_pct": "150000"
+              },
+              "rPr": {
+                "size": 14.0,
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" algn=\"just\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"1400\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "body"
+            }
+          ],
+          "provides_lvls": [
+            "body"
+          ]
+        },
+        {
+          "kind": "textbox",
+          "name": "文本框 6",
+          "type": null,
+          "raw_type": null,
+          "idx": null,
+          "off": {
+            "x": 479425,
+            "y": 3681345
+          },
+          "ext": {
+            "cx": 4403659,
+            "cy": 1021433
+          },
+          "paragraphs": [
+            {
+              "text": "重要标题",
+              "pPr": {
+                "algn": "just",
+                "marL": "285750",
+                "indent": "-285750",
+                "lnSpc_pct": "150000",
+                "buFont": "Wingdings",
+                "buChar": "p"
+              },
+              "rPr": {
+                "size": 14.0,
+                "bold": true,
+                "color": "C00000",
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" marL=\"285750\" indent=\"-285750\" algn=\"just\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc><a:buFont typeface=\"Wingdings\" pitchFamily=\"2\" charset=\"2\" /><a:buChar char=\"p\" /></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"C00000\" /></a:solidFill><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "h1"
+            },
+            {
+              "text": "分点内容",
+              "pPr": {
+                "algn": "just",
+                "marL": "285750",
+                "indent": "-285750",
+                "lnSpc_pct": "150000",
+                "buFont": "Wingdings",
+                "buChar": "p"
+              },
+              "rPr": {
+                "size": 14.0,
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" marL=\"285750\" indent=\"-285750\" algn=\"just\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc><a:buFont typeface=\"Wingdings\" pitchFamily=\"2\" charset=\"2\" /><a:buChar char=\"p\" /></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"1400\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "h2"
+            },
+            {
+              "text": "子点内容",
+              "pPr": {
+                "algn": "just",
+                "marL": "285750",
+                "indent": "-285750",
+                "lnSpc_pct": "150000",
+                "buFont": "系统字体常规体",
+                "buChar": "—"
+              },
+              "rPr": {
+                "size": 14.0,
+                "cs": "+mn-ea"
+              },
+              "pPr_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" marL=\"285750\" indent=\"-285750\" algn=\"just\"><a:lnSpc><a:spcPct val=\"150000\" /></a:lnSpc><a:buFont typeface=\"系统字体常规体\" /><a:buChar char=\"—\" /></a:pPr>",
+              "rPr_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" kumimoji=\"1\" lang=\"zh-CN\" altLang=\"en-US\" sz=\"1400\" dirty=\"0\"><a:cs typeface=\"+mn-ea\" /><a:sym typeface=\"+mn-lt\" /></a:rPr>",
+              "lvl_hint": "h3"
+            }
+          ],
+          "provides_lvls": [
+            "h1",
+            "h2",
+            "h3"
+          ]
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "layouts_count": 5,
+    "masters_count": 1,
+    "sample_slides_count": 6,
+    "note": "生成时按 layout.file 选版式; 占位符按 type+idx 定位; 层级样式查 levels(占位符自带) 或 master.txStyles; 填文字用 a:pPr lvl=N 控层级, 不写显式 rPr 以保留模板样式."
+  }
+}

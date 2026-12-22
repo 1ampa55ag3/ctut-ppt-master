@@ -1,0 +1,9 @@
+# CTUT-PPT-Master 依赖
+# Python >= 3.9；安装: pip install -r requirements.txt
+python-pptx>=0.6.23
+Pillow>=9.0.0
+lxml>=4.9.0
+
+# 可选加速依赖：pypdfium2>=4.30；未安装时使用 pdftoppm。
+# 可选系统依赖：LibreOffice 用于导出 PDF 预览，pdftotext 用于核对卡片末行。
+# 未安装时生成与静态 QA 仍可运行，但报告会明确跳过截图辅助复核。
